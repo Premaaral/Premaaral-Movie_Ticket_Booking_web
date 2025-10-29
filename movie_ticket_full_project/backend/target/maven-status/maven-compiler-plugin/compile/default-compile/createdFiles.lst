@@ -1,0 +1,7 @@
+com\example\moviebackend\controller\BookingController.class
+com\example\moviebackend\MovieBackendApplication.class
+com\example\moviebackend\service\MovieService.class
+com\example\moviebackend\model\Movie.class
+com\example\moviebackend\model\Booking.class
+com\example\moviebackend\service\BookingService.class
+com\example\moviebackend\controller\MovieController.class

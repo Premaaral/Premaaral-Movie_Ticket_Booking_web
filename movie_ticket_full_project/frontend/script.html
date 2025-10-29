@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movie Ticket Booking</title>
+  <link rel="stylesheet" href="script.css">
+</head>
+<body>
+  <li><button id="s-button"><a href="login.html" id="singin">Sign in</a></button></li>
+
+  <div class="container">
+    <h1>Movie Ticket Booking</h1>
+    
+    <div class="movie-list">
+      <h2>Now Showing</h2>
+      <div id="movies" class="movies-grid"></div>
+    </div>
+
+    <div id="seat-modal" class="modal hidden">
+      <div class="modal-content">
+        <span id="close-modal" class="close">&times;</span>
+        <h2 id="movie-title">Select Seats</h2>
+        <p id="showtime"></p>
+        <div class="screen">Screen</div>
+        <div id="seat-grid" class="seat-grid"></div>
+        <p>Price per ticket: ₹<span id="ticket-price">10</span></p>
+        <p>Selected Seats: <span id="selected-seats">0</span></p>
+        <p>Total: ₹<span id="total-price">0</span></p>
+        <button id="book-tickets">Book Tickets</button>
+      </div>
+    </div>
+
+    <div id="summary" class="summary hidden">
+      <h2>Booking Summary</h2>
+      <p id="summary-movie"></p>
+      <p id="summary-showtime"></p>
+      <p id="summary-seats"></p>
+      <p id="summary-total"></p>
+      <button id="new-booking">Book Another Ticket</button>
+    </div>
+
+<div id="payment-modal" class="hidden modal">
+  <div class="modal-content payment-box">
+    <span id="close-payment" class="close">&times;</span>
+    <h2 class="payment-title">Select Payment Method</h2>
+    <div class="payment-options">
+      <div class="payment-option">
+        <input type="radio" id="upi" name="payment" value="UPI">
+        <label for="upi">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/e/e1/UPI-Logo-vector.svg" alt="UPI">
+          <span>UPI (Google Pay / PhonePe / Paytm)</span>
+        </label>
+      </div>
+
+      <div class="payment-option">
+        <input type="radio" id="card" name="payment" value="Card">
+        <label for="card">
+          <img src="https://cdn-icons-png.flaticon.com/512/196/196561.png" alt="Card">
+          <span>Debit / Credit Card</span>
+        </label>
+      </div>
+
+      <div class="payment-option">
+        <input type="radio" id="netbanking" name="payment" value="Netbanking">
+        <label for="netbanking">
+          <img src="https://cdn-icons-png.flaticon.com/512/84/84510.png" alt="Netbanking">
+          <span>Net Banking</span>
+        </label>
+      </div>
+
+      <div class="payment-option">
+        <input type="radio" id="wallet" name="payment" value="Wallet">
+        <label for="wallet">
+          <img src="https://cdn-icons-png.flaticon.com/512/616/616490.png" alt="Wallet">
+          <span>Paytm Wallet / Amazon Pay</span>
+        </label>
+      </div>
+    </div>
+
+    <button id="confirm-payment" class="pay-btn">Proceed to Pay ₹<span id="pay-amount">0</span></button>
+  </div>
+</div>
+
+
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
